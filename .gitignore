@@ -1,0 +1,25 @@
+# Data files (too large for git)
+*.csv
+*.zip
+creditcard.csv
+elec.csv
+
+# Generated outputs
+*.png
+dashboard_data/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Kaggle credentials
+kaggle.json
+~/.kaggle/
+
+# macOS
+.DS_Store
